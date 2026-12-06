@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "sh.kakarot.flexr",
+      "sha256_cert_fingerprints": [
+        "36:62:0B:6A:07:52:C3:F9:1C:E4:79:95:B2:B5:6B:30:B4:36:AE:BF:9C:F3:C8:04:22:05:1A:E6:A9:BB:6B:6E"
+      ]
+    }
+  }
+]
