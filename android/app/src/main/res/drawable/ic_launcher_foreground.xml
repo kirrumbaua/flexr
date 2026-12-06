@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- FLEXR calibrated F-stamp centered inside Android adaptive safe zone (24..84) -->
+    <group
+        android:translateX="24"
+        android:translateY="24"
+        android:scaleX="0.60"
+        android:scaleY="0.60">
+        <path
+            android:fillColor="#F2F3F5"
+            android:pathData="M16,14 L86,14 L73,33 L35,33 L35,86 L16,86 Z" />
+        <path
+            android:fillColor="#0D946C"
+            android:pathData="M47,48 L79,48 L66,67 L47,67 Z" />
+    </group>
+</vector>
