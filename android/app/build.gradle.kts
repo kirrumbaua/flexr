@@ -4,7 +4,7 @@ plugins {
 }
 
 val flexrProxyUrl = (project.findProperty("FLEXR_PROXY_URL") as String?)
-    ?: "https://flexr-proxy.vercel.app"
+    ?: "https://flexr-bice.vercel.app"
 
 android {
     namespace = "sh.kakarot.flexr"
